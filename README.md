@@ -1,0 +1,2 @@
+# Scratcher
+auto scratcher
